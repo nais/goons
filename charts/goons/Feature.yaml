@@ -18,8 +18,8 @@ values:
   residency:
     displayName: Data residency location
     description: The data residency of SCC findings for the tenant, i.e. eu or global
-    config:
-      type: string
+    computed:
+      template: "{{ .Env.scc_residency | quote }}"
   tenant:
     displayName: Tenant name
     computed:
